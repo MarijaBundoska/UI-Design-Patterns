@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf3f5;
+}
+
+#container {
+    width: 950px;
+    margin: 30px auto;
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+h1 {
+    background-color: #24558c;
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+.content {
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+}
+
+.panel {
+    border: 1px solid #ccc;
+    flex: 1;
+    min-height: 180px;
+}
+
+.panel h3 {
+    background-color: #e2e5eb;
+    padding: 10px;
+    margin: 0;
+    font-size: 15px;
+}
+
+.panel-content {
+    padding: 15px;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 8px;
+    margin: 5px;
+}
+
+.error {
+    border: 2px solid red;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #dce8f5;
+}
+
+#progressbar {
+    width: 380px;
+    margin: 5px 10px;
+}
+
+#availableMovies,
+#basket {
+    li-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+#availableMovies li,
+#basket li {
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+
+#availableMovies li.selected,
+#basket li.selected {
+    background-color: #cce5ff;
+    border: 2px solid #24558c;
+}
+
+#availableMovies li.highlight {
+    background-color: #fff2b2;
+    border: 2px solid #e0a800;
+}
+
+.buttons{
+    justify-content: center;
+}
+
+.bottom {
+    align-items: center;
+}
+
+#percent {
+    font-weight: bold;
+}
+
+.ui-progressbar{
+    position: relative;
+}
+
+.ui-progressbar-value {
+    background: #f0c34e;
+}
+
+.ui-progressbar.complete .ui-progressbar-value {
+    background: #45a65a;
+}
